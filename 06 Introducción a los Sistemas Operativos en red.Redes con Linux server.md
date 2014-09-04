@@ -1,4 +1,4 @@
-### 1-Introducción a los Sistemas operativos en red. Redes con Linux server
+### 1-Introducción a los Sistemas operativos en red.   Redes con Linux server
 
 ### 2-Instalación de Linux Ubuntu Server
 
