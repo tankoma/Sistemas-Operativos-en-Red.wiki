@@ -2,6 +2,6 @@
 
 [google]: (http://google.es) "google"
 
-Dentro de google existen varios departamentos.
+Dentro de "google" existen varios departamentos.
 Google departament
 Google fun
