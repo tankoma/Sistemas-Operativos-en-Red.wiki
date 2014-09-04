@@ -9,3 +9,7 @@
 ##Curiosidades
 * [Cuantarazón](http://cuantarazon.com)
 * [Sabiduriainutil](http://sabiduriainutil.com)
+
+##Descargas
+* [MegaHD](http://megahd.me)
+* [Música](http://music4you.hu)
