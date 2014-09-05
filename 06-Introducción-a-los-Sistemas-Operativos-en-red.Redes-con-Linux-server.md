@@ -6,7 +6,7 @@ En Linux, tenemos dos distribuciones diferentes, pero con funcionalidades simila
 
 **Linux Server**
 
-* **Clientes**: Configurados con distribuciones de SO monopuesto que se conectan y validan al servidor para poder empezar a trabajar en red. También son susceptibles de trabajar en una infraestructura de red sin validarse a un servidor e incluso pueden trabajar sin red
+* **Clientes**: Configurados con distribuciones de SO monopuesto que se conectan y validan al servidor para poder empezar a trabajar en red. Los recursos a los que los clientes tienen acceso están gestionados y administrados de forma centralizada desde el equipo servidor. También son susceptibles de trabajar en una infraestructura de red sin validarse a un servidor e incluso pueden trabajar sin red
 
 * **Servidor**: Configurados con distribuciones de SO en red que normalmente gestionan los usuarios en equipos clientes.
 
