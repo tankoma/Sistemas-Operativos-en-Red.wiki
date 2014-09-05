@@ -1,7 +1,9 @@
 ### 1-Introducción a los Sistemas operativos en red.   Redes con Linux server
 
 En Linux, tenemos dos distribuciones diferentes, pero con funcionalidades similares.
+
 **Ubuntu Desktop**
+
 **Ubuntu Server**
 
 * **Clientes**: Configurados con distribuciones de SO monopuesto que se conectan y validan al servidor para poder empezar a trabajar en red. También son susceptibles de trabajar en una infraestructura de red sin validarse a un servidor e incluso pueden trabajar sin red
