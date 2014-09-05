@@ -2,9 +2,9 @@
 
 En Linux, tenemos dos distribuciones diferentes, pero con funcionalidades similares.
 
-**Ubuntu Desktop**
+**Linux Desktop**
 
-**Ubuntu Server**
+**Linux Server**
 
 * **Clientes**: Configurados con distribuciones de SO monopuesto que se conectan y validan al servidor para poder empezar a trabajar en red. También son susceptibles de trabajar en una infraestructura de red sin validarse a un servidor e incluso pueden trabajar sin red
 
