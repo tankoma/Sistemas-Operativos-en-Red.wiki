@@ -53,6 +53,16 @@ Dependiendo de la RAM que tengamos en nuestro equipo, instalaremos la distribuci
 |Ubuntu 12.10 Desktop con escritorio gráfico |  x86 (1GHz)|1 GB de 64 bits  |4 GB            |
 |Ubuntu 12.10 Server                         |            |                 |12 GB           |
 
+
+#### 1.3 Sistema de archivos en Linux Ubuntu Server
+
+Como ya sabemos, los SO Linux gestionan varios tipos diferentes de sistemas de archivos, que determinan de que forma se va a gestionar la seguridad el rendimiento del propio equipo. El sistema de archivos utilizado actualmente en Ubunto es ext4.
+La siguiente tabla muestra las características del sistema de archivos ext4.
+
+![Características Sistema de archivos EXT4](http://i.gyazo.com/f07dc143b9f6abc021c227f700aa539d.png)
+
+
+
 ### 2-Instalación de Linux Ubuntu Server
 
 ### 3-Personalización del servidor Linux
