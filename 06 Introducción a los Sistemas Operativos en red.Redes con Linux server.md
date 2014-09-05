@@ -2,9 +2,9 @@
 
 En Linux, tenemos dos distribuciones diferentes, pero con funcionalidades similares.
 
-**Linux Desktop**
+* **Linux Desktop**
 
-**Linux Server**
+* **Linux Server**
 
 * **Clientes**: Configurados con distribuciones de SO monopuesto que se conectan y validan al servidor para poder empezar a trabajar en red. También son susceptibles de trabajar en una infraestructura de red sin validarse a un servidor e incluso pueden trabajar sin red
 
@@ -41,6 +41,11 @@ Las características más importantes que aportan los SO en red, son las siguien
 2. **Gestión de usuarios**
 3. **Gestión de la red**
 
+#### 1.2 Características de Linux Ubuntu Server. Versiones
+
+Vamos a ver las características más importantes de estos SO de red, así como los requisitos hardware y software necesarios para proceder a su instalación.
+
+Dependiendo de la RAM que tengamos en nuestro equipo, instalaremos la distribución de 32 ó 64 bits en el caso de disponer de más de 4 GB de RAM.
 
 ### 2-Instalación de Linux Ubuntu Server
 
