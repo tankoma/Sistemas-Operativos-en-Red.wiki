@@ -47,6 +47,12 @@ Vamos a ver las características más importantes de estos SO de red, así como 
 
 Dependiendo de la RAM que tengamos en nuestro equipo, instalaremos la distribución de 32 ó 64 bits en el caso de disponer de más de 4 GB de RAM.
 
+|Versión Linux                               | Procesador | Memoria RAM     | Disco Duro     |
+|--------------------------------------------|------------|-----------------|----------------:
+|Ubuntu 12.10 Desktop sin escritorio gráfico |            |512 MB en 32 bits|1 GB            |
+|Ubuntu 12.10 Desktop con escritorio gráfico |  x86 (1GHz)|1 GB de 64 bits  |4 GB            |
+|Ubuntu 12.10 Server                         |            |                 |12 GB           |
+
 ### 2-Instalación de Linux Ubuntu Server
 
 ### 3-Personalización del servidor Linux
