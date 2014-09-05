@@ -1,0 +1,49 @@
+### 1-Introducción a los Sistemas operativos en red.   Redes con Linux server
+
+En Linux, tenemos dos distribuciones diferentes, pero con funcionalidades similares.
+
+**Linux Desktop**
+
+**Linux Server**
+
+* **Clientes**: Configurados con distribuciones de SO monopuesto que se conectan y validan al servidor para poder empezar a trabajar en red. También son susceptibles de trabajar en una infraestructura de red sin validarse a un servidor e incluso pueden trabajar sin red
+
+* **Servidor**: Configurados con distribuciones de SO en red que normalmente gestionan los usuarios en equipos clientes. Los recursos a los que los clientes tienen acceso están gestionados y administrados de forma centralizada desde el equipo servidor.
+
+Servidores y clientes están coordinados para que todos los elementos de la red funcionen correctamente
+
+Aquí podemos encontrar la diferencia clara entre un servidor y un cliente.
+[Cliente-Servidor](https://sites.google.com/site/infor4sanandres/diferencias-entre-cliente-y-servidor)
+A continuación, un video explicativo dónde tambien nos muestra la diferencia entre uno y otro
+[Video Cliente-Servidor](https://www.youtube.com/watch?v=bQ_OPHasO3w)
+
+
+![](http://cdn.timerime.com/cdn-4/upload/resized/120188/1339740/resized_image2_05c9e9a1b3b7a7682653f2ea2d2cd87b.jpg)
+
+#### 1.1 Software de un sistema en red.
+
+En el entorno red, los servidores proporcionan recursos a los clientes y el software de red del cliente permite que estos recursos estén disponibles para los equipos clientes.
+Normalmente, los SO en red son sistemas multitarea, proporcionan el medio que permite a un equipo procesar más de una tarea a la vez.
+Los SO en red actuales están diseñados para poder trabajar con más de un procesador. Las distribuciones de Ubuntu pueden trabajar con hasta dos procesadores de forma simultánea.
+
+En cuanto al software de red necesario para trabajar con estos SO, tenemos que considerar:
+
+* **El software en los clientes**: Estos sistemas vienen preparados para no tener que instalar demasiadas cosas en ellos para conectar con servidores.
+
+* **El software en los servidores**: Los SO servidores traen incorporado todo el software necesario para que los clientes puedan conectarse y validarse a ellos, así como otro tipo de software específico para suministrar servicios a estos clientes.
+
+En general el uso de un SO en red tiene como objetivo optimizar la utilización de recursos de una pequeña o gran red, y sobre todo realizar una gestión centralizada del software y de gran parte de los recursos hardware que se pueden gestionar en una red.
+El administrador de red, a diferencia de Windows que se llamaba administrador, en Linux se llamará root.
+
+Las características más importantes que aportan los SO en red, son las siguientes:
+
+1. **Compartir recursos**
+2. **Gestión de usuarios**
+3. **Gestión de la red**
+
+
+### 2-Instalación de Linux Ubuntu Server
+
+### 3-Personalización del servidor Linux
+
+### 4-Actualización del servidor
