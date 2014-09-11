@@ -64,16 +64,23 @@ La siguiente tabla muestra las características del sistema de archivos ext4.
 
 
 ### 2-Instalación de Linux Ubuntu Server
+1. **Seleccionamos que deseamos hacer**
 ![1er Paso](http://i.gyazo.com/853ac83b21d22edebe197ba40511028a.png)
-Seleccionamos que deseamos hacer
+
+2. **Aqui elejimos la ubicación donde estamos**
 ![2º Paso- Ubicación](http://i.gyazo.com/094d1aebd1901fc9cb9d739634b46136.png)
-Aqui elejimos la ubicación donde estamos
+
+3. **Particionado del disco**
 ![Particionado del Disco](http://i.gyazo.com/46305c203c742dfe4bf72442b0302ba0.png)
-Particionado del disco
+
+4. **Instalación en curso**
 ![Instalación en curso](http://i.gyazo.com/0598e37bd6270d568cc32476ad67ea14.png)
-Instalación en curso
+
+5. **Elección de paquetes que deseamos instalar**
 ![Elección de Programas](http://i.gyazo.com/191fee99557a44ecb644cfac2a754253.png)
-Elección de paquetes
+
+6. **Finalización de la instalación**
+![Finalización ](http://i.gyazo.com/cd070327f2cace8087682d038a6ef73f.png)
 
 
 ### 3-Personalización del servidor Linux
