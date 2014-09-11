@@ -10,7 +10,8 @@ El termino SWAP (_permutación o intercambio_), en el área de informática nos 
 
 ##Metal as a Service [MAAS](https://maas.ubuntu.com/MAAS)
 Nos permite tratar múltiples servidores como un recurso maleable para asignación a problemas específicos y reasignación de forma dinámica
-**Vide explicativo de MAAS** (__Inglés__)
+
+**Video explicativo de MAAS** (__Inglés__)
 [MAAS](http://www.youtube.com/watch?v=J1XH0SQARgo)
 
 ##Logical Volume Manager [LVM](http://es.wikipedia.org/wiki/Logical_Volume_Manager)
