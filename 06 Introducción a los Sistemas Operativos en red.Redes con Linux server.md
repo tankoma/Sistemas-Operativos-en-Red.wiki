@@ -82,6 +82,8 @@ La siguiente tabla muestra las características del sistema de archivos ext4.
 6. **Finalización de la instalación**
 ![Finalización ](http://i.gyazo.com/cd070327f2cace8087682d038a6ef73f.png)
 
+7. **Ya estamos dentro del servidor**
+![Dentro](http://i.gyazo.com/29e1bf869b7d18704a78890f1544da77.png)
 
 ### 3-Personalización del servidor Linux
 
