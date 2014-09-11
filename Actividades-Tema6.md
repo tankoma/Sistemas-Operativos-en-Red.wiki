@@ -1,0 +1,62 @@
+1. Indica al menos dos desventajas de la utilización de equipos en una red con o sin servidor.
+
+    **Ventajas**: Gestionar el inicio de sesión de los clientes / Administrar recursos
+
+    **Desventajas**: Si el servidor se cae, afectará a los equipos clientes de ese server.
+
+2. ¿Puede utilizarse cualquier versión de Linux Ubuntu como servidor en red?
+  **No, solo las orientadas en versión servidor**
+
+3. Podemos instalar Linux Server y Desktop Server en cualquier tipo de hardware? Indica las características
+   **No.**
+   
+   **Ubuntu Desktop**
+     
+     Procesador Intel™ o compatible a 200 Mhz
+     
+     56 Mb de RAM
+    
+     Tarjeta SVGA
+    
+     3 Gib de espacio libre en el disco duro
+
+  **Ubuntu Server**
+   
+    256 MB de memoria
+  
+    2 Gb de espacio en HDD (Incluido swap)
+ 
+    AMD o Intel Procesador de 64-32bits
+
+    Incluido AMD Optaron y Intel EM64T Xeon, para versiones de 64.
+
+4. Que sistema de archivos utilizaremos normalmente para instalar equipos en entorno Linux?
+
+   **Ext4**
+
+5. Si utilizamos el sistema de archivos ext4 en servidores Linux, ¿Que ventajas y desventajas encontraremos respecto al sistema de archivos ext3?
+ - Trabajar con volúmenes de hasta 1 exbibyte y ficheros de tamaño de hasta 16 TB.
+ - Ext4 tiene profundidad de los subdirectorios de hasta 64.000 e incluso más
+ - Permite escribir más datos de una vez, y un rendimiento superior al ext3
+
+6. ¿De que tipo son las particiones que pueden gestionar los SO de la familia Linux?
+ **Primarias y extendidas**
+7. ¿Que sistemas de archivos pueden gestionar Linux en sus particiones?
+ **ext1 , ext2 , ext3 , ext4**
+8. ¿Puedo instalar un SO Linux en una partición que no este activa?
+ **No**
+9. ¿Se puede redimensionar particiones durante el proceso de instalación en Linux Server?
+ **No, debe ser antes de la instalación**
+10. ¿Que diferencia existe entre instalar el SO Linux Server de forma guiada o de forma manual?
+**La forma manual es mucho mas completa, ya que tu elijes todo lo que vas a querer instalar**
+
+11. ¿Es obligatoria la partición del swap para instalar Linux Server?
+**No**
+
+12. Indica para qué se instalan los siguientes servicios durante la instalación de Linux Server. DNS, Samba, SSH y Print server
+
+13. ¿Que ocurre si durante el proceso de instalación de Linux Server instalamos un servicio que posteriormente no vamos a utilizar?
+**Nada**
+
+14. ¿Se pueden instalar posteriormente en Linux Server los servicios no instalados durante el proceso de instalación?
+**Si**
