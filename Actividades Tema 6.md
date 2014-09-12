@@ -60,3 +60,11 @@ Nada, esto no influye en el rendimiento, en todo caso, podremos desinstalarlos d
 
 14. **¿Se pueden instalar posteriormente en Linux Server los servicios no instalados durante el proceso de instalación?**
 Si, desde nuestro terminal podremos instalar los servicios que deseemos.
+
+####Videos Linux
+
+* **Particiones**:[Minuto 1:50](http://www.youtube.com/watch?v=3KkZR9ANXxk) 
+
+* **Sistema de archivos**: [Sistema de archivos](http://www.youtube.com/watch?v=ff514r99XKs)
+
+* **Estructura directorio**:[Estructura directorio](http://www.youtube.com/watch?v=hpEkMfQytDk)
