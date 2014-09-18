@@ -15,3 +15,17 @@ Dentro de [google] existen varios departamentos.
 **passwd**: Comando para cambiar tu contraseña
 
 **wc**: Comando empleado para saber el número de palabras que compone uno o mas archivos.
+
+
+
+###Comandos y configuración
+
+####Configuración
+
+**etc/hosts**: Es el lugar elejido por el sistema operativo para guardar la correspondencia entre dominios y direcciones IP
+
+**etc/hostname**: Este archivo define las interfaces de red físicas del host local. Muestra o establece el nombre actual del sistema
+
+**etc/interfaces**: Aquí es donde se puede configurar cómo el sistema está conectado a la red
+
+**etc/environment**: Es el primer archivo que abre el sistema operativo al abrir sesión. Contiene variables que especifican el entorno básico de todos los procesos.
