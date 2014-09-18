@@ -6,6 +6,11 @@ Dentro de [google] existen varios departamentos.
 * [google] departament
 * [google] fun
 
+
+###Comandos y configuración
+
+####Comandos
+
 **Who**: Lista los usuarios conectados en ese momento en la red, el tiempo que llevan conectados y el nombre del host.
 
 **Who am i**: Muestra el nombre del usuario que ejecuta el comando
@@ -15,10 +20,6 @@ Dentro de [google] existen varios departamentos.
 **passwd**: Comando para cambiar tu contraseña
 
 **wc**: Comando empleado para saber el número de palabras que compone uno o mas archivos.
-
-
-
-###Comandos y configuración
 
 ####Configuración
 
