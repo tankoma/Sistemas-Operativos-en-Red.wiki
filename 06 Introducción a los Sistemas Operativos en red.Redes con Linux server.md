@@ -104,4 +104,6 @@ Después de este proceso, tendremos que reiniciar los servicios de red. Empleare
 
 * **sudo /etc/init.d/networking restart** (Este es el menos aconsejado)
 
+A la hora de escoger como queremos conectarnos a internet, elejiremos la opción de hacerlo directamente desde la tarjeta de red física, ya que sino, nos puede dar problemas.
+
 ### 4-Actualización del servidor
