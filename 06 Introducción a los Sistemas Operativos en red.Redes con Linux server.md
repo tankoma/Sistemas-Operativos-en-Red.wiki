@@ -93,9 +93,9 @@ La siguiente tabla muestra las características del sistema de archivos ext4.
 
 **netmask** 255.255.255.0
 
-**gateway** 192.168.1.1                                                  
+**gateway** 192.168.1.1   Puerta de enlace que emplea el router                                               
 
-**dns-nameservers** 8.8.8.8 
+**dns-nameservers** 8.8.8.8 Dirección IP de un servidor de Internet que resuelva los nombres de dominio, en este caso, el de Google
 
 ![](http://i.gyazo.com/0416908cb4d50e5025926a4f0b06a084.png)
 
