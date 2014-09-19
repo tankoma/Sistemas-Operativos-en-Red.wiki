@@ -99,4 +99,9 @@ La siguiente tabla muestra las características del sistema de archivos ext4.
 
 ![](http://i.gyazo.com/0416908cb4d50e5025926a4f0b06a084.png)
 
+Después de este proceso, tendremos que reiniciar los servicios de red. Emplearemos dos comandos:
+* **sudo /etc/init.d/networking stop** & **sudo /etc/init.d/networking start**
+
+* **sudo /etc/init.d/networking restart** (Este es el menos aconsejado)
+
 ### 4-Actualización del servidor
