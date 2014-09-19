@@ -1,0 +1,1 @@
+**NAT** : [Que es la NAT](http://www.youtube.com/watch?v=Bc1za1P3af4)
