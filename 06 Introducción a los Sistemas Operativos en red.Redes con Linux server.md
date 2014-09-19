@@ -87,4 +87,10 @@ La siguiente tabla muestra las características del sistema de archivos ext4.
 
 ### 3-Personalización del servidor Linux
 
+iface eth0 inet static
+address 192.168.1.163 (IP en la cúal trabajaremos)
+netmask 255.255.255.0
+gateway 192.168.1.1
+dns-nameservers 8.8.8.8 
+
 ### 4-Actualización del servidor
