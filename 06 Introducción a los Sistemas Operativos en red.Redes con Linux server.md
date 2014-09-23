@@ -110,8 +110,11 @@ A la hora de escoger como queremos conectarnos a internet, elejiremos la opción
 
 En el archivo **/etc/apt/sources.list**, encontramos los repositorios disponibles donde el sistema buscará actualizaciones y los programas para instalar.
 
-**$ sudo apt-get update**: Esta orden revisa los repositorios en busca de actualizaciones.
+```bash
+$ sudo apt-get update: Esta orden revisa los repositorios en busca de actualizaciones.
 
-**$ sudo apt-get upgrade**: Se aplica después de la orden anterior, esta instala  las actualizaciones encontradas con la orden anterior.
+$ sudo apt-get upgrade: Se aplica después de la orden anterior, esta instala  las actualizaciones encontradas con la orden anterior.
 
-**$ sudo-do release upgrade**: Actualiza la versión del sistema operativo.
+$ sudo-do release upgrade: Actualiza la versión del sistema operativo.
+
+```
