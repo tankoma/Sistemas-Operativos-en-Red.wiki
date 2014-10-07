@@ -74,3 +74,21 @@ $ sudo deluser -remove-all-files xxxx
 $ sudo userdel -r xxxx (Eliminamos el directorio personal de usuario)
 $ sudo userdel -f xxxx (permite eliminar usuario con sesión iniciada)
 
+```
+
+####4.3 Modifiación de usuarios
+
+Con los usuarios dados de alta, podemos modificar cualquiera de sus datos, como directorio personal de trabajo, shell por defecto, contraseña, etc. 
+Utilizaremos el comando **usermod** con varios parámetros
+
+```bash
+
+$ sudo usermod -d xxx (Creará nuevo directorio de trabajo, añadiendo -m se moverán todos los archivos del home viejo al nuevo.
+$ sudo usermod -e xxx (Especificaremos la fecha en la que la cuenta se expirará; AAAA-MM-DD. 
+$ sudo usermod -g xxx (Cambiar ID del grupo inicial del usuario.
+$ sudo usermod -u xxx (Modificar el UID del usuario).
+$ sudo usermod -l xxx (Modificar el login del usuario).
+$ sudo usermod -L xxx (Bloquearemos la cuenta del usuario).
+$ sudo usermod -U xxx (Desbloquearemos la cuenta del usuario bloqueado).
+$ sudo usermod -s ó -shell (Modificamos el shell de inicio de usuario).
+
