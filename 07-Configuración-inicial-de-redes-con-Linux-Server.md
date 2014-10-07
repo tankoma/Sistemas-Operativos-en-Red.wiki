@@ -50,3 +50,27 @@ $ sudo shutdown -c
 **Openssh-server**: Es un conjunto de herramientas para el control remoto de los ordenadores conectados en red y la transferencia de datos entre ordenadores conectados en red, y de forma cifrada
 
 ### 4-Usuarios en Linux Server
+
+Todos los usuarios que vamos a gestionar en este SO son **usuarios locales** del sistema, es decir, su gestión, alta, aja y modifiación solamente afectarán al equipo en el eu estemos gestionando estos usuarios, pero no al resto de equipos de red.
+
+Cuando damos de alta estos usuarios, podremos iniciar sesión en este equipo desde el mismo equipo físico o desde otros equipos de la red por SSH
+
+####4.1 Alta de usuarios linux
+
+Linux necesita siempre que un usuario se valide ante el sistema para poder trabajar en él. Cada uno de ellos ejecutará su sesión de trabajo en un terminal y realizará las tareas de administración sobre las que tenga privilegios.
+
+El usuario que se valida en el sistema tiene que haber sido dado de alta previamente por el root o el usuario principal del equipo. Una vez creado el usuario, este podrá iniciar sesión en el ordenador de forma local y , si es el caso, en forma remota por SSH.
+
+Podemos crear usuarios utilizando el comando **useradd**, pero no es posible personalizar nada.
+
+####4.2 Borrado y eliminación de usuarios Linux
+
+El borrado de usuarios, no implica nada más que la eliminación de la cuenta en sí misma y, a menos que se indique lo contrario, no elimina nada más. Para borrar usuarios, primero debemos asegurarnos de tener privilegios suficientes para realizar esta operación, igual que cuando los hemos creado.
+
+```bash
+
+$ sudo deluser xxxx (dónde "x" será el usuario)
+$ sudo deluser -remove-all-files xxxx 
+$ sudo userdel -r xxxx (Eliminamos el directorio personal de usuario)
+$ sudo userdel -f xxxx (permite eliminar usuario con sesión iniciada)
+
