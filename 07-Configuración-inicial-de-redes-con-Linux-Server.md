@@ -91,4 +91,32 @@ $ sudo usermod -l xxx (Modificar el login del usuario).
 $ sudo usermod -L xxx (Bloquearemos la cuenta del usuario).
 $ sudo usermod -U xxx (Desbloquearemos la cuenta del usuario bloqueado).
 $ sudo usermod -s ó -shell (Modificamos el shell de inicio de usuario).
+```
 
+####4.4 Gestión de contraseñas
+
+El comando **chage** sirve para realizar una administración básica de contraseña
+
+```bash
+
+$ sudo chage -l xxx (Veremos datos de la cuenta)
+$ sudo chage -M 60 xxx (Poner el número de días en la cual expirará la contraseña).
+$ sudo chage -m 20 xxx (Días para poder cambiar la contraseña).
+$ sudo chage -W 10 xxx (Aviso de cambio de contraseña en 10 días).
+$ sudo chage -E 2014-12-07 (La cuenta expirará el día especificado).
+```
+
+El comando **passwd** nos permite tambien introducir la contraseña del usuario para agregar una o modificarla.
+
+```bash
+
+$ sudo passwd root (Asignar contraseña al root)
+$ sudo passwd (El usuario que tiene la sesión iniciada se le solicitará la contraseña antigua y la nueva por duplicado.
+$ sudo passwd xxx ( Cambiar la contraseña al usuario)
+$ sudo passwd xxx -x 25 -w 7 -i 3 (La clave caduca a los 25 días, se avise de la caducidad a una semana y que pasados tres días sin modificar la clave se bloquee la cuenta.
+
+```
+
+####4.5 Gestión de grupos 
+
+ 
