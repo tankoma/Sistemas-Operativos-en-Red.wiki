@@ -119,4 +119,5 @@ $ sudo passwd xxx -x 25 -w 7 -i 3 (La clave caduca a los 25 días, se avise de l
 
 ####4.5 Gestión de grupos 
 
+
  
