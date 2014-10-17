@@ -123,14 +123,14 @@ Se entiende por grupo un conjunto de usuarios o incluso otros grupos, de tal for
 
 Cuando damos de alta a un usuario en Linux, se le hace pertenecer a un grupo que se crea al crear el usuario y que tienen el mismo nombre del usuario.
 
-#####**root**: A este grupo pertenece el usuario root y aquellos otros usuarios a los que queramos dejar que administren casi por completo el ordenador local.
+**root**: A este grupo pertenece el usuario root y aquellos otros usuarios a los que queramos dejar que administren casi por completo el ordenador local.
 
-#####**users**: Grupo general de usuarios. Normalmente los usuarios que creemos tendremos que asignarlos a este grupo.
+**users**: Grupo general de usuarios. Normalmente los usuarios que creemos tendremos que asignarlos a este grupo.
 
-#####**admin o adm**: Los invitados tienen predeterminadamente el mismo acceso que los miembros del grupo _Usuarios_, excepto la cuenta _Invitado_, que tiene mas restricciones.
+**admin o adm**: Los invitados tienen predeterminadamente el mismo acceso que los miembros del grupo _Usuarios_, excepto la cuenta _Invitado_, que tiene mas restricciones.
 
-#####**ssh**: Grupo al que pertenecerán usuarios a los que se les permita conexión remota al sistema por SSH
+**ssh**: Grupo al que pertenecerán usuarios a los que se les permita conexión remota al sistema por SSH
 
-#####**dhcp**: Los usuarios que pertenezcan a este grupo podrán administrar el servicio DHCP del equipo
+**dhcp**: Los usuarios que pertenezcan a este grupo podrán administrar el servicio DHCP del equipo
 
  
