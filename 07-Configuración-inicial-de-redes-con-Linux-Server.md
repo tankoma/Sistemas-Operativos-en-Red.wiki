@@ -133,4 +133,15 @@ Cuando damos de alta a un usuario en Linux, se le hace pertenecer a un grupo que
 
 **dhcp**: Los usuarios que pertenezcan a este grupo podrán administrar el servicio DHCP del equipo
 
- 
+
+####4.6 Ficheros para la gestión de usuarios y grupos 
+
+Algunos ficheros relacionados con las cuentas de usuario, contraseñas y otras credenciales son:
+
+**/etc/passwd**:  Contiene información de cada usuario; ID, gurpo principal, descripción, shell, etc.  
+
+**/etc/shadow**  Contiene los passwords encriptados de los usuarios cuando se emplean shadow passwords
+
+**/etc/group**:   Contiene los grupos y los miembros de cada grupo, excepto para el gru. principal      
+
+**/etc/skel**:   Directorio que contiene el contenido del directorio de los nuevos usuarios             
