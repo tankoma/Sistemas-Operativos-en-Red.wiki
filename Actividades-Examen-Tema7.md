@@ -63,4 +63,4 @@
 **No**
 
 21. ¿Puede tener un usuario dos entradas en el fichero /etc/passwd?
-
+**No**
