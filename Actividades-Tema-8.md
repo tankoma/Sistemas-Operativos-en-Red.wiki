@@ -25,12 +25,15 @@ Con el servicio SSH
 9. ¿En qué ubicacion podemos encontrar el fichero de configuración smb.conf de Samba?
 /etc/samba/smb.conf
 
-10.¿Qué indican los caracteres # y ; en el fichero smb.conf?
+10. ¿Qué indican los caracteres # y ; en el fichero smb.conf?
 Las líneas que contengan estos caracteres estarán comentadas.
 
 11. ¿Qué significa cada una de las partes de esta línea: http//localhost:901?
+
 http: protocolo
+
 localhost: direción IP del servidor
+
 :901: Indicamos el puerto
 
 12. ¿Puede cualquier usuario administrar SWAT?
@@ -41,9 +44,13 @@ Editando el fichero smb.conf y modificando las líneas equivalentes
 
 14. ¿Qué significa cada uno de los siguientes parámetros? 
 **workgroups**: Indicamos el nombre NetBios del dominio
+
 **netbios name**: Indicamos el nombre NetBios del equipo, sin que coincida con el workgroup
+
 **security**: Configuramos Samba como un server de autenticación para los usuarios dados de alta
+
 **preferred master**: Indicamos que Samba será el controlador de dominio maestro. Estatus ALTO
+
 **domain logons**: 
 
 15.¿ Como se reinician los servicios de Samba?
