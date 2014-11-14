@@ -60,7 +60,7 @@
 **Pueden ejecutar casi cualquier orden en el sistema**
 
 20. ¿Puede un grupo contener otros grupos?
-**No**
+**Si**
 
 21. ¿Puede tener un usuario dos entradas en el fichero /etc/passwd?
 **No**
