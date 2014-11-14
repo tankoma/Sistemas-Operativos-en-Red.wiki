@@ -32,7 +32,7 @@
 
 4. **Que sistema de archivos utilizaremos normalmente para instalar equipos en entorno Linux?**
 
-   Ext4
+   Ext4 para la partición de sistema y swap apra la partición de intercambio.
 
 5. **Si utilizamos el sistema de archivos ext4 en servidores Linux, ¿Que ventajas y desventajas encontraremos respecto al sistema de archivos ext3?**
  - Trabajar con volúmenes de hasta 1 exbibyte y ficheros de tamaño de hasta 16 TB.
