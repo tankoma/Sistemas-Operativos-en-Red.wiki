@@ -45,7 +45,7 @@
  ext1 , ext2 , ext3 , ext4 , FAT32, NTFS y la SWAP
 8. **¿Puedo instalar un SO Linux en una partición que no este activa?**
  Si que se puede, pero el sistema no arrancará. Deberemos indicar en el GRUB que sistema queremos iniciar para que   el sistema active la partición
-9. **¿Se puede redimensionar particiones durante el proceso de instalación en Linux Server?**
+9.(NO) **¿Se puede redimensionar particiones durante el proceso de instalación en Linux Server?**
  No, debe ser antes de la instalación
 10. **¿Que diferencia existe entre instalar el SO Linux Server de forma guiada o de forma manual?**
 La forma manual es mucho mas completa, ya que tu elijes todo lo que vas a querer instalar, en cambio, la guiada se te aplicarán muchas cosas por defecto, como por ejemplo, el idioma.
