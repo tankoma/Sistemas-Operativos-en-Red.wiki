@@ -5,7 +5,7 @@
     **Desventajas**: Si el servidor se cae, afectará a los equipos clientes de ese server.
 
 2. **¿Puede utilizarse cualquier versión de Linux Ubuntu como servidor en red?**
-  No, solo las orientadas en versión servidor
+  No, solo las orientadas en versión servidor. Pero tenemos la opción de instalar los servicios de un server a una versión Desktop
 
 3. **Podemos instalar Linux Server y Desktop Server en cualquier tipo de hardware? Indica las características**
    No.
