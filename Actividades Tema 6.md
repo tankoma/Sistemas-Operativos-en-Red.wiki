@@ -68,7 +68,7 @@ Si, ya que vas a tener un mayor rendimiento.
 Nada, esto no influye en el rendimiento, en todo caso, podremos desinstalarlos desde el terminal.
 
 14.**¿Se pueden instalar posteriormente en Linux Server los servicios no instalados durante el proceso de instalación?**
-Si, desde nuestro terminal podremos instalar los servicios que deseemos.
+Si, desde nuestro terminal podremos instalar los servicios que deseemos o mediante el TASKSEL.
 
 ####Videos Linux
 
