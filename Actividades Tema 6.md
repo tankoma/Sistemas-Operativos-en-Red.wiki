@@ -42,7 +42,7 @@
 6. **¿De que tipo son las particiones que pueden gestionar los SO de la familia Linux?**
  Primarias, extendidas y lógicas.
 7. **¿Que sistemas de archivos pueden gestionar Linux en sus particiones?**
- ext1 , ext2 , ext3 , ext4
+ ext1 , ext2 , ext3 , ext4 , FAT32, NTFS y la SWAP
 8. **¿Puedo instalar un SO Linux en una partición que no este activa?**
  No
 9. **¿Se puede redimensionar particiones durante el proceso de instalación en Linux Server?**
