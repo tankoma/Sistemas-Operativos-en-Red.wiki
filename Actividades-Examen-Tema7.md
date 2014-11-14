@@ -9,7 +9,7 @@
 
 4. Di al menos dos formas de apagar el equipo si hemos iniciado sesión como root.
 
-**Poweroff shutdown -c**
+**Poweroff shutdown -n**
 
 
 5. ¿Puede cualquier usuario programar el apagado del SO?
