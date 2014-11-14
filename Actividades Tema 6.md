@@ -72,6 +72,18 @@ Si, desde nuestro terminal podremos instalar los servicios que deseemos o median
 
 15.**¿Puede el usuario root iniciar sesión directamente en el sistema?
 No
+
+
+
+17.**¿Que ficheros es necesario retocar par a cambbiar el nombre al equipo?
+Los ficheros host y hostname
+
+18.**¿Qué fichero es el que contiene la configuración del equipo?
+El fichero interfaces, que esta dentro de /etc/apt/interfaces
+
+19.**¿Que dos valores son obligatorios para configurar la IP de un equipo en modo consola?
+address y netmask.
+
 ####Videos Linux
 
 * **Particiones**:[Minuto 1:50](http://www.youtube.com/watch?v=3KkZR9ANXxk) 
