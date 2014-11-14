@@ -59,10 +59,10 @@ Si, ya que vas a tener un mayor rendimiento.
 * Samba: Configurar el equipo como controlador de dominio. Comunicación entre sistemas Windows y Linux
 * Print Server: Convertir el equipo en un servicio de impresión
 
-13. **¿Que ocurre si durante el proceso de instalación de Linux Server instalamos un servicio que posteriormente no vamos a utilizar?**
+13.**¿Que ocurre si durante el proceso de instalación de Linux Server instalamos un servicio que posteriormente no vamos a utilizar?**
 Nada, esto no influye en el rendimiento, en todo caso, podremos desinstalarlos desde el terminal.
 
-14. **¿Se pueden instalar posteriormente en Linux Server los servicios no instalados durante el proceso de instalación?**
+14.**¿Se pueden instalar posteriormente en Linux Server los servicios no instalados durante el proceso de instalación?**
 Si, desde nuestro terminal podremos instalar los servicios que deseemos.
 
 ####Videos Linux
