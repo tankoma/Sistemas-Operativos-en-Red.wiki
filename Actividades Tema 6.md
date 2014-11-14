@@ -59,9 +59,10 @@ Si, ya que vas a tener un mayor rendimiento.
 
 12.**Indica para qué se instalan los siguientes servicios durante la instalación de Linux Server. DNS, Samba, SSH y Print server**
 
-* DNS: Asociar nombres de equipos
+* DNS: Asociar nombres de equipos con una IP
 * Samba: Configurar el equipo como controlador de dominio. Comunicación entre sistemas Windows y Linux
 * Print Server: Convertir el equipo en un servicio de impresión
+* SSH: Permite conectar equipos entre sí de forma segura, para poder trabajar sin la necesidad de tener el PC delante.
 
 13.**¿Que ocurre si durante el proceso de instalación de Linux Server instalamos un servicio que posteriormente no vamos a utilizar?**
 Nada, esto no influye en el rendimiento, en todo caso, podremos desinstalarlos desde el terminal.
