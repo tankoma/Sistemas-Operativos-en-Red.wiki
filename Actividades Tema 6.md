@@ -51,7 +51,7 @@
 9.**¿Se puede redimensionar particiones durante el proceso de instalación en Linux Server?**
  No, debe ser antes de la instalación
 
-10. **¿Que diferencia existe entre instalar el SO Linux Server de forma guiada o de forma manual?**
+10.**¿Que diferencia existe entre instalar el SO Linux Server de forma guiada o de forma manual?**
 La forma manual es mucho mas completa, ya que tu elijes todo lo que vas a querer instalar, en cambio, la guiada se te aplicarán muchas cosas por defecto, como por ejemplo, el idioma.
 
 11.**¿Es obligatoria la partición del swap para instalar Linux Server?**
