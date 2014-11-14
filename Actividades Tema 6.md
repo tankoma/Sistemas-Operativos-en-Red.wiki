@@ -70,6 +70,8 @@ Nada, esto no influye en el rendimiento, en todo caso, podremos desinstalarlos d
 14.**¿Se pueden instalar posteriormente en Linux Server los servicios no instalados durante el proceso de instalación?**
 Si, desde nuestro terminal podremos instalar los servicios que deseemos o mediante el TASKSEL.
 
+15.**¿Puede el usuario root iniciar sesión directamente en el sistema?
+No
 ####Videos Linux
 
 * **Particiones**:[Minuto 1:50](http://www.youtube.com/watch?v=3KkZR9ANXxk) 
