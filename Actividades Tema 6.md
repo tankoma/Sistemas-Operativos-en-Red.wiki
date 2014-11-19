@@ -70,18 +70,18 @@ Nada, esto no influye en el rendimiento, en todo caso, podremos desinstalarlos d
 14.**¿Se pueden instalar posteriormente en Linux Server los servicios no instalados durante el proceso de instalación?**
 Si, desde nuestro terminal podremos instalar los servicios que deseemos o mediante el TASKSEL.
 
-15.**¿Puede el usuario root iniciar sesión directamente en el sistema?
+15.**¿Puede el usuario root iniciar sesión directamente en el sistema?**
 No
 
 
 
-17.**¿Que ficheros es necesario retocar par a cambbiar el nombre al equipo?
+17.**¿Que ficheros es necesario retocar par a cambbiar el nombre al equipo?**
 Los ficheros host y hostname
 
-18.**¿Qué fichero es el que contiene la configuración del equipo?
+18.**¿Qué fichero es el que contiene la configuración del equipo?**
 El fichero interfaces, que esta dentro de /etc/apt/interfaces
 
-19.**¿Que dos valores son obligatorios para configurar la IP de un equipo en modo consola?
+19.**¿Que dos valores son obligatorios para configurar la IP de un equipo en modo consola?**
 address y netmask.
 
 ####Videos Linux
