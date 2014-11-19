@@ -118,3 +118,6 @@ $ sudo apt-get upgrade: Se aplica después de la orden anterior, esta instala  l
 $ sudo-do release upgrade: Actualiza la versión del sistema operativo.
 
 ```
+
+LAMP= http://drupalalsur.org/apuntes/como-instalar-un-servidor-lamp-en-ubuntu-1404
+Samba = http://www.howtoforge.com/samba-server-ubuntu-14.04-lts
