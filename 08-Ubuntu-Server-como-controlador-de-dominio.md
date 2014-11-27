@@ -11,7 +11,7 @@ El potencial de Samba es hacer que un equipo Linux, sea Server o Desktop, pueda 
 
 **Análisis del fichero de configuración de Samba**
 
-La configuración de este servicio la podemos encontrar en el directorio **/etc/samba/smb.conf y aplicaremos los cambios que creamos oportunos para su correcto funcionamiento.
+La configuración de este servicio la podemos encontrar en el directorio **/etc/samba/smb.conf** y aplicaremos los cambios que creamos oportunos para su correcto funcionamiento.
 
 **Administración de Samba**
 
