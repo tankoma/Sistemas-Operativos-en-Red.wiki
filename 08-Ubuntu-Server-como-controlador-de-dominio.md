@@ -31,3 +31,19 @@ $ sudo service smbd start
 
 En este apartado vamos a ver la configuración del Server como controlador de dominio, de tal forma que los usuarios de una red puedan conectarse al equipo a través de cliente Windows o Linux y acceder a los recursos de red compartidos y centralizados desde el servidor.
 
+Para configurar Linux Server como controlador de dominio, veremos la pág 169 con el caso práctico 6
+
+**Usuarios samba en un controlador de dominio**
+
+```bash
+$ sudo adduser "X"
+$ sudo smbpasswd -a
+$ sudo pdbedit -L
+```
+
+Paso 1: Agregaremos un usuario al sistema Linux  
+Paso 2: Agregaremos una contraseña al servicio Samba  
+Paso 3: Comprobaremos los usuarios en Samba
+
+
+
