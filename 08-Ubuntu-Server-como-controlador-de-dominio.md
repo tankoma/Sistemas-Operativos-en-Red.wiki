@@ -29,3 +29,5 @@ $ sudo service smbd start
 
 ### 2-Ubunutu Server como controlador de dominio
 
+En este apartado vamos a ver la configuración del Server como controlador de dominio, de tal forma que los usuarios de una red puedan conectarse al equipo a través de cliente Windows o Linux y acceder a los recursos de red compartidos y centralizados desde el servidor.
+
