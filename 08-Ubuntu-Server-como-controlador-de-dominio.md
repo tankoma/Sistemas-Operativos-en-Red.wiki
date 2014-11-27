@@ -45,5 +45,23 @@ Paso 1: Agregaremos un usuario al sistema Linux
 Paso 2: Agregaremos una contraseña al servicio Samba  
 Paso 3: Comprobaremos los usuarios en Samba
 
+**Recursos compartidos Samba**
 
+Crearemos la carpeta que deseamos compartir, para ello utilizaremos el comando **sudo mkdir /nombrecarpeta**  
+Seguidamente, asignaremos permisos a la carpeta, utilizando **sudo chmod 777 /nombrecarpeta**  
+Reiniciaremos el servicio samba, **sudo service smbd stop/start**  
 
+En el archivo de configuración de la carpeta compartida nos encontramos con varios parámetros, veamos cuales son:  
+* Security Options  
+**read only**: Compartir la carpeta como lectura (yes) o lectura escritura (no)  
+**guest ok**: Permitir el acceso de invitados (yes) o solo a usuarios válidos (no)  
+**hosts allow**: Nombres de equipos desde los que se ha validado un usuario para que acceda a la carpeta  
+**hosts deny**: Los equipos en los que se validan a los usuarios a los que se les deniega el acceso al recurso  
+
+* Browse Options  
+**browseable**: Que pueda verse (yes) o no verse (no) cuando naveguemos por la red
+
+* Event Log Options  
+**avaliable**: La carpeta compartida está disponible (yes) o no en la red (no)  
+
+* Resto de opciones
