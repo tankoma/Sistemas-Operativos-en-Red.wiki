@@ -5,7 +5,7 @@ Gracias a este protocolo, es posible que ordenadores con diferentes SO se vean c
 El potencial de Samba es hacer que un equipo Linux, sea Server o Desktop, pueda funcionar como un controlador de dominio de Directorio Activo e incluso como cliente de otros dominios.
 
 **Verifiación de la instalación samba**  
-* Debemos tener instalados los paquetes ** samba smbclient samba-common samba-common-bin y smbfs  
+* Debemos tener instalados los paquetes **samba smbclient samba-common samba-common-bin y smbfs**  
 * $ sudo dpkg -l  para comprobar los paquetes instalados  
 * $ sudo service smbd stop/start  
 
