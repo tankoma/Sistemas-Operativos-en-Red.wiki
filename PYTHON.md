@@ -1,5 +1,5 @@
 **Operadores Lógicos**
-
+``` bash
 < = menor qué  
 > = mayor qué  
 <= = menor qué o igual  
@@ -8,3 +8,4 @@
 != = No es igual a  
 and = "Y"  
 or = "O"  
+```
