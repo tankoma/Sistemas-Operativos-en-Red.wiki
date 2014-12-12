@@ -26,3 +26,11 @@ print("Mi nombre es "+nombre+" y tengo "+edad+" años y el doble de mi edad es"+
 print("Mi nombre es ",nombre," y tengo ",edad," años y el doble de mi edad es",(edad*2),"años")
 
 print("Mi nombre comlpeto es %s %s y mi edad es %s y la mitad de mi edad es"%(nombre, apellido, edad, edad/2))
+
+
+##Signos de Escape
+
+**\n**: New Line (Todo lo que vaya detrás bajará a la siguiente línea)
+
+**\**: Utilizando la barra contrariada, le indicamos que el carácter que va detrás, no es lo que es.
+
