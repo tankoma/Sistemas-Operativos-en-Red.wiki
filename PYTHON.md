@@ -34,4 +34,4 @@ print("Mi nombre comlpeto es %s %s y mi edad es %s y la mitad de mi edad es"%(no
 
 **\**: Utilizando la barra contrariada, le indicamos que el carácter que va detrás, no es lo que es.
 
-**\t:**: Utilizamos el escape **T** para tabular 
+**\t**: Utilizamos el escape **T** para tabular 
