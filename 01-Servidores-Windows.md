@@ -6,7 +6,7 @@
 
 2.¿Cuántos servicios necesita un SO como mínimo para ser servidor? 
 
-Seguridad, compartición de archivos y web
+**Seguridad, compartición de archivos y web**
 
 3.Indica al menos dos SO en entorno cliente y dos en entorno servidor
 
@@ -16,8 +16,8 @@ Seguridad, compartición de archivos y web
 
 4.¿Cuántos equipos puedo integrar en una red local con o sin servidor? 
 
-Los que quieras
+**Los que quieras**
 
 5.¿Se puede instalar Windows 2008 R2 Server en cualquier tipo de hardware?
 
-No, necesitaremos, 1GHz de procesador, 512 Mb de RAM y Disco duro 8 Gb 
+**No, necesitaremos, 1GHz de procesador, 512 Mb de RAM y Disco duro 8 Gb**
