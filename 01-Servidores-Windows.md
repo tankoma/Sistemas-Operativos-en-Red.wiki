@@ -16,8 +16,16 @@
 
 4.¿Cuántos equipos puedo integrar en una red local con o sin servidor? 
 
-**Los que quieras**
+**Sin**: 254
+
+**Con**:
 
 5.¿Se puede instalar Windows 2008 R2 Server en cualquier tipo de hardware?
 
 **No, necesitaremos, 1GHz de procesador, 512 Mb de RAM y Disco duro 8 Gb**
+
+6.¿Qué sistema de archivos utilizaremos normalmente para instalar equipos en entorno Windows Server?
+
+**Sistema NTFS**
+
+7.Si utilizamos el sistema de archivos FAT en servidores Windows,¿qué ventajas y desventajas encontraremos respecto del sistema de archivos NTFS?
