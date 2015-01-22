@@ -29,3 +29,5 @@
 **Sistema NTFS**
 
 7.Si utilizamos el sistema de archivos FAT en servidores Windows,¿qué ventajas y desventajas encontraremos respecto del sistema de archivos NTFS?
+
+**El sistema de archivos NTFS tiene mayor seguridad en la red, el sistema FAT no suele ser utilizado por servers ya que no permite gestionar privilegios y permisos de acceso a recursos**
