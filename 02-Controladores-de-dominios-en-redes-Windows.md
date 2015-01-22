@@ -2,7 +2,7 @@
 **Si, soporta 8, 16, 32 y 64 bits**
 
 2.¿Cuál es la característica que determina la portabilidad de estos SO?  
-**Permite la gestión de multiplataformas hardware
+**Permite la gestión de multiplataformas hardware**
 
 3.¿Se puede iniciar Windows Server en modo seguro?  
 **Sí**
@@ -35,7 +35,7 @@
 **1-Antes de empezar, asegurarnos de que el admin tenga una contraseña segura, que el equipo tenga una IP fija, el servidor principal DNS sea el mismo, actualizaciones instaladas.  
 2-Seleccionaremos los roles del servidor.  
 3-Confirmaremos que deseamos instalar  
-4-Progreso y resultado **
+4-Progreso y resultado**
 
 13.¿Se puede instalar un controlador de dominio adicional a un controlador de dominio principal?  
 **Si**  
