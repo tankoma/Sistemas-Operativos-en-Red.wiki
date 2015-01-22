@@ -39,7 +39,7 @@
 **Si, pero no arrancará**
 
 10.¿Se pueden redimensionar particiones durante el proceso de instalación en Windows Server?  
-**Si, hay una ventana exclusiva para ello, y las versiones que lo tienen son el 2003 y 2008. **
+**Si, hay una ventana exclusiva para ello, y las versiones que lo tienen son el 2003 y 2008.**
 
 11.¿Se puede instalar Windows 2008R2 Server en particiones de tipo FAT32?
 **No, utilizaremos el tipo NTFS**
