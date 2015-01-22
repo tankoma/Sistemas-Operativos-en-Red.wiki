@@ -11,7 +11,7 @@
 **Toda la información de la sesión como archivos abiertos, procesos, desaparecerá**
 
 5.¿Es lo mismo un dominio que el Directorio Activo o Active Directory?  
-**No, el dominio es una agrupación de equipos y usuarios que facilita la administración de los equipos, y el Active directory determina la utilización de recursos de red de forma centralizada.
+**No, el dominio es una agrupación de equipos y usuarios que facilita la administración de los equipos, y el Active directory determina la utilización de recursos de red de forma centralizada.**
 
 6.¿Un grupo se considera unidad organizativa?  
 **No**
