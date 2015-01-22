@@ -45,7 +45,7 @@
 **No, utilizaremos el tipo NTFS**
 
 12.Indica que funciones están instalados en Windows 2008 al terminar la instalación  
-**Servidor Web, aplicaciones, impresora, de dominio de Directorio Activo, DHCP, DNS, Fax, de archivos, acceso y políticas de red y Terminal Services.
+**Servidor Web, aplicaciones, impresora, de dominio de Directorio Activo, DHCP, DNS, Fax, de archivos, acceso y políticas de red y Terminal Services.**
 
 13.¿Puedo decidir, durante el proceso de instalación, las funciones que incorporará el SO?  
 **No, las decidiremos cuando termine el proceso**
