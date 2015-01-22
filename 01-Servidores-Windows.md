@@ -31,3 +31,21 @@
 7.Si utilizamos el sistema de archivos FAT en servidores Windows,¿qué ventajas y desventajas encontraremos respecto del sistema de archivos NTFS?
 
 **El sistema de archivos NTFS tiene mayor seguridad en la red, el sistema FAT no suele ser utilizado por servers ya que no permite gestionar privilegios y permisos de acceso a recursos**
+
+8.¿De que tipo son las particiones que pueden gestionar los SO de la familia Server de Windows?   
+**Primaria (SO), Extendidas (almacenamiento) y lógicas.
+
+9.¿Puede instalar un SO en una partición que no está activa?  
+**Si, pero no arrancará**
+
+10.¿Se pueden redimensionar particiones durante el proceso de instalación en Windows Server?  
+**Si, hay una ventana exclusiva para ello, y las versiones que lo tienen son el 2003 y 2008. **
+
+11.¿Se puede instalar Windows 2008R2 Server en particiones de tipo FAT32?
+**No, utilizaremos el tipo NTFS**
+
+12.Indica que funciones están instalados en Windows 2008 al terminar la instalación  
+**Servidor Web, aplicaciones, impresora, de dominio de Directorio Activo, DHCP, DNS, Fax, de archivos, acceso y políticas de red y Terminal Services.
+
+13.¿Puedo decidir, durante el proceso de instalación, las funciones que incorporará el SO?  
+**No, las decidiremos cuando termine el proceso**
