@@ -1,5 +1,5 @@
 1.¿Con qué herramienta crearemos usuarios en un equipos Windows que ha sido promovido a controlador de dominio?  
-**DA (Directory Active) **
+**DA (Directory Active)**
 
 2.¿En que equipo de la red podrán iniciar sesión estos usuarios?  
 **En los que estén en el mismo domino y autorizados**
@@ -25,7 +25,7 @@
 9.¿Podemos tener creados dos grupos con el mismo nombre en dos unidades organizativas diferentes?  
 **Si esta en diferente dominio sí**
 
- 
+
 10.¿Es obligatorio asignar una contraseña cuando se crea un usuario en Directory Active?  
 **Sí, y cuando iniciemos sesión nos pedirá que la cambiemos**
 
@@ -51,7 +51,7 @@
 
 
 18.Si montamos una relación de confianza bidireccional del D1 con el D2 y del D3, ¿qué implicaciones tendrá este proceso?  
-**Nos permitirá el acceso a los recursos de los 3 dominios hasta el punto concedido al usuario por el administrador de cada dominio**
+**Nos permitirá el acceso a los recursos de los 3 dominios hasta el punto concedido al usuario por el administrador de cada dominio**  
  
 19.¿Cuantas plantilla de usuario se pueden crear en DA?  
 **Las que consideremos oportunas**
