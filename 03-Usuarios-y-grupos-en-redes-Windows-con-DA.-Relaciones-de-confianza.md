@@ -51,7 +51,8 @@
 
 
 18.Si montamos una relación de confianza bidireccional del D1 con el D2 y del D3, ¿qué implicaciones tendrá este proceso?  
-**Nos permitirá el acceso a los recursos de los 3 dominios hasta el punto concedido al usuario por el administrador de cada dominio**  
+**Nos permitirá el acceso a los recursos de los 3 dominios hasta el punto concedido al usuario por el administrador de cada dominio**
+
  
 19.¿Cuantas plantilla de usuario se pueden crear en DA?  
 **Las que consideremos oportunas**
