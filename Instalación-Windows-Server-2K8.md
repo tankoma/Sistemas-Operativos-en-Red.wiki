@@ -9,3 +9,13 @@
 **Instalación**  
 ![3](http://i.gyazo.com/8d2ad2b62cfc64bbe4f40d4b2275b864.png)  
 
+**Contraseña 1ª vez**  
+![4](http://i.gyazo.com/a0eafecd0a6cc849fd854bd8438ee8b4.png)  
+
+**Configuración de Red**  
+![5](http://i.gyazo.com/5409ce58a8ec5f576a294f467efd359e.png)  
+
+**Nombre equipo y Dominio**  
+![6](http://i.gyazo.com/66fcf2e238e2ee6d0d28ea16a1855a6b.png)  
+
+
