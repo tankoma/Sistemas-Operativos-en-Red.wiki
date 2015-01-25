@@ -18,4 +18,8 @@
 **Nombre equipo y Dominio**  
 ![6](http://i.gyazo.com/66fcf2e238e2ee6d0d28ea16a1855a6b.png)  
 
+**Habilitar escritorio remoto**  
+![7](http://i.gyazo.com/d846ee930a49b6c13b1192a327707ef2.png)  
+
+
 
