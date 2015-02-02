@@ -24,3 +24,8 @@
 **Conexión a Escritorio Remoto**  
 ![8](http://i.gyazo.com/b245aa7af8deb251f4767ed1fe93e08d.png)
 
+**Credenciales**  
+![9](http://i.gyazo.com/95c94d92740933ab0458f08dac34dc5e.png)  
+
+**Escritorio Remoto**  
+![10](http://i.gyazo.com/029656125091079aeeb1407033954ce9.png)
