@@ -21,5 +21,6 @@
 **Habilitar escritorio remoto**  
 ![7](http://i.gyazo.com/d846ee930a49b6c13b1192a327707ef2.png)  
 
-
+**Conexión a Escritorio Remoto**  
+![8](http://gyazo.com/b245aa7af8deb251f4767ed1fe93e08d)
 
