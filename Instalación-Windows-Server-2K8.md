@@ -28,4 +28,7 @@
 ![9](http://i.gyazo.com/95c94d92740933ab0458f08dac34dc5e.png)  
 
 **Escritorio Remoto**  
-![10](http://i.gyazo.com/029656125091079aeeb1407033954ce9.png)
+![10](http://i.gyazo.com/029656125091079aeeb1407033954ce9.png)  
+
+**Configuración**  
+![11](https://camo.githubusercontent.com/2c4b8ffdf5f3ba176b8881b94091fcf4c29d953c/68747470733a2f2f73332d65752d776573742d312e616d617a6f6e6177732e636f6d2f6d6e792d666f746f732f776562732f324b382e706e67)
