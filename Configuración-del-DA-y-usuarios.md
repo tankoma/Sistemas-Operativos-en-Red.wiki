@@ -3,3 +3,6 @@
 
 **Usuario Nuevo en DA** (Click derecho y elegimos; Nuevo - Usuario)  
 ![2](http://i.gyazo.com/1f4be744d4e47abbd447bd9291c59089.png)
+
+**Credenciales del usuario**  
+![3](http://i.gyazo.com/4ca76bccdddc3560b0f2e8259724a167.png)
