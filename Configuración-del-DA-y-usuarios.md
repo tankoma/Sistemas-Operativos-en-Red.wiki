@@ -6,3 +6,6 @@
 
 **Credenciales del usuario**  
 ![3](http://i.gyazo.com/4ca76bccdddc3560b0f2e8259724a167.png)
+
+**Habilitar usuario escritorio remoto**
+![4](http://i.gyazo.com/84f9a2b98b9d284c23aace7f90129c11.png)
