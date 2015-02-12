@@ -15,3 +15,7 @@
 * **MAAS** (Metal as a Service) : permite tratar múltiples servidores como un recurso maleable para asignación a problemas específicos y reasignación de forma dinámica.
 
 * **LVM** (Logical Volume Manager) : Implementación de administrador de volúmenes lógicos para Linux.  
+
+###Tema 5
+
+**FQDN**: Fully qualified domain name  
